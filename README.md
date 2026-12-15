@@ -1,8 +1,8 @@
 # dungeonbooks ssh-bookshop
 
 `ssh` in, see what our book clubs are reading. One shelf: the monthly Sci-Fi &
-Fantasy picks, then the Horror club's, each newest first, with the current Sci-Fi
-& Fantasy pick starred. Inspired by
+Fantasy picks, then the Horror club's, then the Fantasy Romance club's, each
+newest first, with the current Sci-Fi & Fantasy pick starred. Inspired by
 [`terminal.shop`](https://www.terminal.shop) (`ssh terminal.shop`).
 
 ## How it works
