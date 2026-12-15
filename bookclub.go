@@ -1,10 +1,11 @@
 package main
 
 // catalog is the book club shelf and the whole shop: ssh in, see what we're
-// reading. Two clubs, each newest first: the monthly Sci-Fi & Fantasy club
+// reading. Three clubs, each newest first: the monthly Sci-Fi & Fantasy club
 // (which ran as the plain "Monthly Book Club" until mid 2025), then the Horror
-// club, which started in October 2025. The Sci-Fi & Fantasy club comes first
-// because featured() opens the shop on the top entry.
+// club, which started in October 2025, then the Fantasy Romance club, which
+// started in January 2027. The Sci-Fi & Fantasy club comes first because
+// featured() opens the shop on the top entry.
 //
 // This is the one hand-edited copy of the list. taranat.com renders its shelves
 // from the API built on it, so a pick added here reaches both.
@@ -14,6 +15,9 @@ package main
 // different edition. Without one, readers get our affiliate link by ISBN.
 // dungeonbooks.com has no product pages until the new storefront sells books.
 var catalog = []Book{
+	{ISBN: "9798217190379", BookTitle: "Neuromancer", Author: "William Gibson", Collection: collBookClub, Month: "2027-01",
+		Format: "paperback, deluxe edition", Pages: 320, WeightGrams: 426,
+		Blurb: "Case was the best console cowboy in the Sprawl until he stole from his employers and they burned out his nervous system. A mysterious new employer offers to fix him, for one more run. The 1984 novel that named cyberspace."},
 	{ISBN: "9781250904966", BookTitle: "The Scarlet Ball", Author: "Nghi Vo", Collection: collBookClub, Month: "2026-11",
 		Format: "hardcover", Pages: 336, WeightGrams: 408,
 		Blurb: "Gilded Age New York, where the old families keep their power by marrying demons. Judith Ban, convent girl turned courtesan turned failed thief, is hired to stand in for a missing debutante through a season that ends at the Scarlet Ball."},
@@ -98,6 +102,9 @@ var catalog = []Book{
 		Pages: 160, WeightGrams: 272,
 		Blurb: "Laura lives quietly in an Austrian castle until a carriage crashes nearby and leaves behind a beautiful guest. The vampire story that came before Dracula."},
 
+	{ISBN: "9798217048373", BookTitle: "An Immaculate Deception", Author: "Isabela Livino", Collection: collHorror, Month: "2027-01",
+		Format: "hardcover", Pages: 304, WeightGrams: 482,
+		Blurb: "Pernambuco, Brazil, 1877. Madalena is pregnant and unmarried when a storm wrecks her carriage, and she wakes in her lover's secluded family home. Leandro has gone silent and watchful, the doctor who runs the house is hiding something, and the mirrors keep disappearing."},
 	{ISBN: "9780063433083", BookTitle: "Strange Pictures", Author: "Uketsu", Collection: collHorror, Month: "2026-11",
 		Format: "paperback", Pages: 240, WeightGrams: 227,
 		Blurb: "Nine childlike drawings, each hiding a clue: a pregnant woman's blog sketches, a boy's picture of his house, the last thing a murder victim drew. Piece them together and they tell one story. Translated by Jim Rion."},
@@ -140,6 +147,10 @@ var catalog = []Book{
 	{ISBN: "9780593874325", BookTitle: "The Bewitching", Author: "Silvia Moreno-Garcia", Collection: collHorror, Month: "2025-10",
 		Format: "hardcover", Pages: 368, WeightGrams: 540,
 		Blurb: "Three women in three eras, from 1900s Mexico to a 1990s New England college, and the witchcraft that links them. From the author of Mexican Gothic."},
+
+	{ISBN: "9798347108626", BookTitle: "Blood of Silver", Author: "Allie Nguyen", Collection: collFantasyRomance, Month: "2027-01",
+		Format: "hardcover", Pages: 448, WeightGrams: 680,
+		Blurb: "On the day of her mother's funeral, Linh follows a strange boy into Ebrirene, the realm her mother once protected as a princess. Her mother's seal against the demons at its border is failing, and Linh has to learn a magic she never knew she had. First of the Gilded Moon duology."},
 }
 
 // featured is the index of the pick the shop opens on: the newest Sci-Fi &
